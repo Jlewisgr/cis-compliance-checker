@@ -1,0 +1,80 @@
+{
+  "summary": {
+    "total_checks": 10,
+    "passed": 6,
+    "failed": 2,
+    "not_applicable": 2
+  },
+  "results": [
+    {
+      "control_id": "CIS-6.1.2",
+      "title": "Ensure /etc/passwd permissions are configured (644 or stricter)",
+      "severity": "High",
+      "status": "PASS",
+      "remediation": ""
+    },
+    {
+      "control_id": "CIS-6.1.3",
+      "title": "Ensure /etc/shadow permissions are configured (640 or stricter)",
+      "severity": "High",
+      "status": "PASS",
+      "remediation": ""
+    },
+    {
+      "control_id": "CIS-5.2.8",
+      "title": "Ensure SSH root login is disabled",
+      "severity": "High",
+      "status": "NOT APPLICABLE",
+      "remediation": ""
+    },
+    {
+      "control_id": "CIS-5.2.10",
+      "title": "Ensure SSH password authentication is disabled (key-based only)",
+      "severity": "Medium",
+      "status": "NOT APPLICABLE",
+      "remediation": ""
+    },
+    {
+      "control_id": "CIS-1.1.1",
+      "title": "Ensure world-writable files do not exist in /etc",
+      "severity": "Medium",
+      "status": "PASS",
+      "remediation": ""
+    },
+    {
+      "control_id": "CIS-5.4.1",
+      "title": "Ensure password expiration is configured (PASS_MAX_DAYS <= 365)",
+      "severity": "Low",
+      "status": "FAIL",
+      "remediation": "Set 'PASS_MAX_DAYS 365' or stricter in /etc/login.defs"
+    },
+    {
+      "control_id": "CIS-3.1.1",
+      "title": "Ensure IP forwarding is disabled (unless system is a router)",
+      "severity": "Medium",
+      "status": "PASS",
+      "remediation": ""
+    },
+    {
+      "control_id": "CIS-4.1",
+      "title": "Ensure a Mandatory Access Control system is enabled (AppArmor/SELinux)",
+      "severity": "Medium",
+      "status": "FAIL",
+      "remediation": "Install and enable AppArmor (Debian/Ubuntu) or SELinux (RHEL-based)"
+    },
+    {
+      "control_id": "CIS-2.1.1",
+      "title": "Ensure unnecessary services are not listening on all interfaces",
+      "severity": "Low",
+      "status": "PASS",
+      "remediation": ""
+    },
+    {
+      "control_id": "CIS-1.5.1",
+      "title": "Ensure core dumps are restricted",
+      "severity": "Low",
+      "status": "PASS",
+      "remediation": ""
+    }
+  ]
+}

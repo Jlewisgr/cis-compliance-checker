@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Compliance Report</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; background:#f4f6f8; margin:0; padding:32px; color:#222; }
+  h1 { margin-bottom:4px; }
+  .subtitle { color:#666; margin-bottom:24px; }
+  .cards { display:flex; gap:16px; margin-bottom:32px; flex-wrap: wrap; }
+  .card { background:white; border-radius:10px; padding:18px 24px; box-shadow:0 1px 3px rgba(0,0,0,0.1); min-width:150px; }
+  .card .num { font-size:28px; font-weight:700; }
+  .card .label { color:#666; font-size:13px; text-transform:uppercase; letter-spacing:0.03em; }
+  table { width:100%; border-collapse:collapse; background:white; border-radius:10px; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,0.1); }
+  th, td { text-align:left; padding:12px 16px; border-bottom:1px solid #eee; font-size:14px; vertical-align:top; }
+  th { background:#2c3e50; color:white; font-weight:600; }
+  code { background:#eef1f3; padding:2px 6px; border-radius:4px; }
+</style>
+</head>
+<body>
+  <h1>Compliance Report — CIS Distribution Independent Linux (subset)</h1>
+  <div class="subtitle">Generated 2026-07-27 18:09 &middot; 10 controls evaluated &middot; 60% pass rate</div>
+
+  <div class="cards">
+    <div class="card"><div class="num">10</div><div class="label">Total Checks</div></div>
+    <div class="card"><div class="num" style="color:#1e8449">6</div><div class="label">Passed</div></div>
+    <div class="card"><div class="num" style="color:#c0392b">2</div><div class="label">Failed</div></div>
+    <div class="card"><div class="num" style="color:#7f8c8d">2</div><div class="label">Not Applicable</div></div>
+  </div>
+
+  <table>
+    <tr><th>Control ID</th><th>Description</th><th>Severity</th><th>Status</th></tr>
+    
+        <tr>
+          <td><code>CIS-6.1.2</code></td>
+          <td>Ensure /etc/passwd permissions are configured (644 or stricter)</td>
+          <td><span style="background:#c0392b;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">High</span></td>
+          <td><span style="background:#1e8449;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">PASS</span></td>
+        </tr>
+        <tr>
+          <td><code>CIS-6.1.3</code></td>
+          <td>Ensure /etc/shadow permissions are configured (640 or stricter)</td>
+          <td><span style="background:#c0392b;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">High</span></td>
+          <td><span style="background:#1e8449;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">PASS</span></td>
+        </tr>
+        <tr>
+          <td><code>CIS-5.2.8</code></td>
+          <td>Ensure SSH root login is disabled</td>
+          <td><span style="background:#c0392b;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">High</span></td>
+          <td><span style="background:#7f8c8d;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">NOT APPLICABLE</span></td>
+        </tr>
+        <tr>
+          <td><code>CIS-5.2.10</code></td>
+          <td>Ensure SSH password authentication is disabled (key-based only)</td>
+          <td><span style="background:#d68910;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">Medium</span></td>
+          <td><span style="background:#7f8c8d;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">NOT APPLICABLE</span></td>
+        </tr>
+        <tr>
+          <td><code>CIS-1.1.1</code></td>
+          <td>Ensure world-writable files do not exist in /etc</td>
+          <td><span style="background:#d68910;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">Medium</span></td>
+          <td><span style="background:#1e8449;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">PASS</span></td>
+        </tr>
+        <tr>
+          <td><code>CIS-5.4.1</code></td>
+          <td>Ensure password expiration is configured (PASS_MAX_DAYS <= 365)<div style='color:#666;font-size:12px;margin-top:4px;'>Remediation: Set 'PASS_MAX_DAYS 365' or stricter in /etc/login.defs</div></td>
+          <td><span style="background:#2874a6;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">Low</span></td>
+          <td><span style="background:#c0392b;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">FAIL</span></td>
+        </tr>
+        <tr>
+          <td><code>CIS-3.1.1</code></td>
+          <td>Ensure IP forwarding is disabled (unless system is a router)</td>
+          <td><span style="background:#d68910;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">Medium</span></td>
+          <td><span style="background:#1e8449;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">PASS</span></td>
+        </tr>
+        <tr>
+          <td><code>CIS-4.1</code></td>
+          <td>Ensure a Mandatory Access Control system is enabled (AppArmor/SELinux)<div style='color:#666;font-size:12px;margin-top:4px;'>Remediation: Install and enable AppArmor (Debian/Ubuntu) or SELinux (RHEL-based)</div></td>
+          <td><span style="background:#d68910;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">Medium</span></td>
+          <td><span style="background:#c0392b;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">FAIL</span></td>
+        </tr>
+        <tr>
+          <td><code>CIS-2.1.1</code></td>
+          <td>Ensure unnecessary services are not listening on all interfaces</td>
+          <td><span style="background:#2874a6;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">Low</span></td>
+          <td><span style="background:#1e8449;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">PASS</span></td>
+        </tr>
+        <tr>
+          <td><code>CIS-1.5.1</code></td>
+          <td>Ensure core dumps are restricted</td>
+          <td><span style="background:#2874a6;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">Low</span></td>
+          <td><span style="background:#1e8449;color:white;padding:3px 10px;border-radius:12px;font-size:12px;">PASS</span></td>
+        </tr>
+  </table>
+</body>
+</html>
